@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6472908559720443368
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2005925787725918690}
+  - component: {fileID: 4448493456425829576}
+  m_Layer: 0
+  m_Name: Polyomino
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2005925787725918690
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6472908559720443368}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.88694, y: 0.45717, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4448493456425829576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6472908559720443368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 563a546c394c71f43b7bd901c72a2131, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Polyomino
+  _blockPrefab: {fileID: 8180943634857031742, guid: dfa163839269f324ba88c6c861947977, type: 3}
+  _ghostPrefab: {fileID: 996962690574876304, guid: 0c36b6f231df49f459dc76ff4b701788, type: 3}
+  _blockColors:
+  - {fileID: 21300000, guid: a514e250412f209479db5ccbb11280be, type: 3}
+  - {fileID: 21300000, guid: 9f77f455e7931d844ae7ffb7fad51b05, type: 3}
+  - {fileID: 21300000, guid: 2c02f4601cb0b4f4db18911baf7bb004, type: 3}
+  - {fileID: 21300000, guid: 2ab7b07e5b54d284ea144e24751e20e7, type: 3}
+  - {fileID: 21300000, guid: 48a4bc2a53b2279439979518c1b1f5f4, type: 3}
+  - {fileID: 21300000, guid: 79e1b8e08282d3d4d85539a4541125a1, type: 3}
